@@ -3,9 +3,9 @@
 
 2.Syndicates:There are no more syndicates are conducted in university but there is an option of syndicates and syndicate time table.
 
-3. Notice Board vs Announcement:These both terms are conflicting only one should be there in majuonline and   unfortunately 
+3.Notice Board vs Announcement:These both terms are conflicting only one should be there in majuonline and   unfortunately 
 these are never maintained.
-  Current timetable Vs New table: Again two conflicting terms there should be old and new timetable.These terms degrades the user experience as it creates confusion.
+Current timetable Vs New table: Again two conflicting terms there should be old and new timetable.These terms degrades the user experience as it creates confusion.
 
 4.Load management: During registration servers becomes down as they can not response to huge traffic.
 
